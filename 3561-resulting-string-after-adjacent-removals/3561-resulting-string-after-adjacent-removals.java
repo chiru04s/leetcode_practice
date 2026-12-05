@@ -1,28 +1,28 @@
 class Solution {
     public String resultingString(String s) {
-         StringBuilder stack = new StringBuilder();
+        StringBuilder stack = new StringBuilder();
 
-    for (char ch : s.toCharArray()) {
+        for (char ch : s.toCharArray()) {
 
-        if (stack.length() > 0) {
+            if (stack.length() > 0) {
 
-            char top = stack.charAt(stack.length() - 1);
+                char top = stack.charAt(stack.length() - 1);
 
-            // Check if characters are consecutive
-            if (Math.abs(top - ch) == 1 ||
-                Math.abs(top - ch) == 25) {
+                
+                if (Math.abs(top - ch) == 1 ||
+                        Math.abs(top - ch) == 25) {
 
-                // Remove the previous character
-                stack.deleteCharAt(stack.length() - 1);
+                    
+                    stack.deleteCharAt(stack.length() - 1);
 
-                continue;
+                    continue;
+                }
             }
+
+            
+            stack.append(ch);
         }
 
-        // Add current character
-        stack.append(ch);
-    }
-
-    return stack.toString();
+        return stack.toString();
     }
 }
