@@ -135,6 +135,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/chiru04s/leetcode_practice/tree/master/0100-same-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/chiru04s/leetcode_practice/tree/master/0301-remove-invalid-parentheses) |
 ## Binary Search
 |  |
@@ -199,10 +200,12 @@
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/chiru04s/leetcode_practice/tree/master/0100-same-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/chiru04s/leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/chiru04s/leetcode_practice/tree/master/0100-same-tree) |
 | [2097-valid-arrangement-of-pairs](https://github.com/chiru04s/leetcode_practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/chiru04s/leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Eulerian Circuit
@@ -217,4 +220,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/chiru04s/leetcode_practice/tree/master/2097-valid-arrangement-of-pairs) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/chiru04s/leetcode_practice/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
