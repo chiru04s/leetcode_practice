@@ -19,6 +19,7 @@
 | [1882-process-tasks-using-servers](https://github.com/chiru04s/leetcode_practice/tree/master/1882-process-tasks-using-servers) |
 | [1929-concatenation-of-array](https://github.com/chiru04s/leetcode_practice/tree/master/1929-concatenation-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/chiru04s/leetcode_practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2301-match-substring-after-replacement](https://github.com/chiru04s/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/chiru04s/leetcode_practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/chiru04s/leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/chiru04s/leetcode_practice/tree/master/2747-count-zero-request-servers) |
@@ -35,6 +36,7 @@
 | [0523-continuous-subarray-sum](https://github.com/chiru04s/leetcode_practice/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/chiru04s/leetcode_practice/tree/master/0560-subarray-sum-equals-k) |
 | [1207-unique-number-of-occurrences](https://github.com/chiru04s/leetcode_practice/tree/master/1207-unique-number-of-occurrences) |
+| [2301-match-substring-after-replacement](https://github.com/chiru04s/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/chiru04s/leetcode_practice/tree/master/2747-count-zero-request-servers) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/chiru04s/leetcode_practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/chiru04s/leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -60,6 +62,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/chiru04s/leetcode_practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/chiru04s/leetcode_practice/tree/master/1021-remove-outermost-parentheses) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chiru04s/leetcode_practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/chiru04s/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/chiru04s/leetcode_practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/chiru04s/leetcode_practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/chiru04s/leetcode_practice/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -227,4 +230,8 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/chiru04s/leetcode_practice/tree/master/0100-same-tree) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/chiru04s/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
