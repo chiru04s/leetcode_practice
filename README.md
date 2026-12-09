@@ -112,6 +112,7 @@
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/chiru04s/leetcode_practice/tree/master/0050-powx-n) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/chiru04s/leetcode_practice/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/chiru04s/leetcode_practice/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/chiru04s/leetcode_practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -234,4 +235,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/chiru04s/leetcode_practice/tree/master/2301-match-substring-after-replacement) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/chiru04s/leetcode_practice/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
