@@ -33,6 +33,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/chiru04s/leetcode_practice/tree/master/0205-isomorphic-strings) |
 | [0523-continuous-subarray-sum](https://github.com/chiru04s/leetcode_practice/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/chiru04s/leetcode_practice/tree/master/0560-subarray-sum-equals-k) |
 | [1207-unique-number-of-occurrences](https://github.com/chiru04s/leetcode_practice/tree/master/1207-unique-number-of-occurrences) |
@@ -52,6 +53,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/chiru04s/leetcode_practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/chiru04s/leetcode_practice/tree/master/0022-generate-parentheses) |
+| [0205-isomorphic-strings](https://github.com/chiru04s/leetcode_practice/tree/master/0205-isomorphic-strings) |
 | [0301-remove-invalid-parentheses](https://github.com/chiru04s/leetcode_practice/tree/master/0301-remove-invalid-parentheses) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/chiru04s/leetcode_practice/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/chiru04s/leetcode_practice/tree/master/0412-fizz-buzz) |
