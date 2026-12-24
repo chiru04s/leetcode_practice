@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/chiru04s/leetcode_practice/tree/master/0238-product-of-array-except-self) |
+| [0354-russian-doll-envelopes](https://github.com/chiru04s/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
 | [0414-third-maximum-number](https://github.com/chiru04s/leetcode_practice/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/chiru04s/leetcode_practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/chiru04s/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -96,6 +97,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/chiru04s/leetcode_practice/tree/master/0022-generate-parentheses) |
+| [0354-russian-doll-envelopes](https://github.com/chiru04s/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
 | [0678-valid-parenthesis-string](https://github.com/chiru04s/leetcode_practice/tree/master/0678-valid-parenthesis-string) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/chiru04s/leetcode_practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/chiru04s/leetcode_practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -131,6 +133,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0354-russian-doll-envelopes](https://github.com/chiru04s/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
 | [0414-third-maximum-number](https://github.com/chiru04s/leetcode_practice/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/chiru04s/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0539-minimum-time-difference](https://github.com/chiru04s/leetcode_practice/tree/master/0539-minimum-time-difference) |
@@ -155,6 +158,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0354-russian-doll-envelopes](https://github.com/chiru04s/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chiru04s/leetcode_practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/chiru04s/leetcode_practice/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Heap (Priority Queue)
@@ -251,4 +255,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chiru04s/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0354-russian-doll-envelopes](https://github.com/chiru04s/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
 <!---LeetCode Topics End-->
